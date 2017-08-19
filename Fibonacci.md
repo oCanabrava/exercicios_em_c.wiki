@@ -1,0 +1,1 @@
+Sequência Fibonacci que permita o usuário escolher quantos termos quer impresso. Lembrando que x tem que ser diferente de zero.
